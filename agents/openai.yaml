@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI VOC to Growth Actions"
+  short_description: "将跨渠道 AI 产品用户声音转化为可验证的产品与增长动作"
+  default_prompt: "Use $ai-voc-to-growth-actions to research VOC for an AI product and turn the evidence into product and growth actions."
